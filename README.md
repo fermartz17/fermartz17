@@ -1,11 +1,5 @@
-# 🛡️ Tu Marca Digital en la Era Digital | Perfil Profesional
-> *"Construyendo una huella digital segura, ética e impactante desde la Universidad Tecnológica de Panamá
-(UTP)."*
-UNIVERSIDAD TECNOLÓGICA DE PANAMÁ
-FACULTAD DE INGENIERÍA DE SISTEMAS COMPUTACIONALES
-DEPARTAMENTO DE ARQUITECTURA Y REDES DE COMPUTADORA
----
-### 🌐 1. Importancia de la Marca Digital (Sobre mí)
+Perfil Profesional
+
 ¡Hola! 👋 Soy Luis Martínez , estudiante de 1.er año de la Licenciatura en Ciberseguridad en la
 **Universidad Tecnológica de Panamá (UTP)**.
 Entiendo la marca personal no como un currículum estático, sino como la demostración activa de mi aprendizaje
